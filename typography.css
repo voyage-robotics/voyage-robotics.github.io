@@ -1,0 +1,39 @@
+/* Shared typography across the homepage and standalone pages. */
+:root{--type-section:32px;--type-card:22px;--type-body:14px;--type-small:13px}
+body{font-family:"Inter Variable","Noto Sans TC Variable",Inter,"Noto Sans TC",sans-serif;font-weight:400;line-height:1.75}
+.section-heading h2,.pilot-heading h2,.development .section-heading h2,.projects .pilot-heading h2{font-size:var(--type-section);font-weight:650;line-height:1.35;letter-spacing:-.5px;margin:0}
+.section-heading .section-tagline,.pilot-heading .pilot-motto{font-size:15px;font-weight:400;line-height:1.8;margin-top:8px;color:var(--muted)}
+.project-body h3,.join-card h3,.development-grid h3,.team-card h2{font-size:var(--type-card);font-weight:650;line-height:1.45;letter-spacing:0}
+.pilot-school-placeholder h3{font-size:20px;font-weight:650;line-height:1.65;letter-spacing:0}
+.hero-text,.join-card p,.development-grid p,.development-grid .ev3-lesson ol,.standalone-page p{font-size:var(--type-body);font-weight:400;line-height:1.85}
+.tagline{font-size:15px;font-weight:600;line-height:1.65}
+.nav-wrap nav,.button,.project-body .post-link,.development-grid .story-source,.learning-actions>.ev3-lesson>summary,.team-card .story-source,.hero-media .hero-explore{font-size:var(--type-small);font-weight:600;line-height:1.65;letter-spacing:0}
+.hero-identity .eyebrow,.hero-identity .hero-core-values,.development-grid .eyebrow{font-size:11px;font-weight:600;line-height:1.7;letter-spacing:.6px}
+.filters button,.project-meta,.visual-chip,.team-card p{font-size:12px;line-height:1.7}
+.impact-strip span{font-size:12px;line-height:1.7}
+.impact-strip>p{font-size:24px;font-weight:650;line-height:1.5}
+.footer-top p,.footer-top .email-link,.footer-top .facebook-link{font-size:13px;font-weight:400;line-height:1.8}
+.footer-bottom{font-size:12px;font-weight:400;line-height:1.7}
+.standalone-page h1{font-size:36px;font-weight:650;line-height:1.35;letter-spacing:-.5px}
+.development-grid h3{min-height:2.9em}
+@media(max-width:680px){
+ :root{--type-section:28px;--type-card:20px}
+ .section-heading h2,.pilot-heading h2,.development .section-heading h2,.projects .pilot-heading h2{font-size:var(--type-section)}
+ .section-heading .section-tagline,.pilot-heading .pilot-motto{font-size:14px}
+ .pilot-school-placeholder h3{font-size:18px}
+ .standalone-page h1{font-size:30px}
+ .impact-strip>p{font-size:22px}
+ .development-grid h3{min-height:0}
+}
+
+.projects .section-heading h2,.join .section-heading h2{font-size:var(--type-section);line-height:1.35}.development-grid .brickcode-copy>p{min-height:3.6em}.development-grid .brickcode-copy>.learning-actions{margin-top:auto}@media(max-width:680px){.development-grid .brickcode-copy>p{min-height:0}}
+
+html[lang] .standalone-page h1{font-size:36px;line-height:1.35;letter-spacing:-.5px}html[lang] .team-card h2{font-size:var(--type-card);line-height:1.45;letter-spacing:0}html[lang] .section-heading h2,html[lang] .pilot-heading h2{font-size:var(--type-section);line-height:1.35;letter-spacing:-.5px}@media(max-width:680px){html[lang] .standalone-page h1{font-size:30px}}
+
+html[lang] .footer-grouped h2{font-size:13px;font-weight:650;line-height:1.7;letter-spacing:0}.footer-grouped .footer-identity p{margin-top:18px}
+
+html[lang=zh-Hant] .footer-wordmark .brand-small{font-size:12px;letter-spacing:1px;line-height:1.6;font-weight:500;margin-top:9px}
+
+.development-grid h3{min-height:0;margin-top:0;margin-bottom:20px}.development-grid .module-project h3{margin-top:10px}
+
+.footer-wordmark .brand-small{white-space:nowrap}
