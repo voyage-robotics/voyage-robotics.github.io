@@ -11,7 +11,7 @@ Object.assign(dictionary.zh,{press2024Video:"77701A 斬獲 Amaze Award 驚奇獎
 Object.assign(dictionary.en,{press2024Video:"Team 77701A wins the Amaze Award"});
 Object.assign(dictionary.zh,{"press2023Title0":"竹市實中雙語部國中生獲 VEX 全球虛擬機器人挑戰賽金牌","press2023Source0":"自由時報","press2023Title1":"2023 VEX 世界賽評審獎獲獎紀錄","press2023Source1":"Team Blank・YouTube"});
 Object.assign(dictionary.en,{"press2023Title0":"IBSH junior high students win gold in the VEX virtual robotics challenge","press2023Source0":"Liberty Times","press2023Title1":"Win judge’s award in 2023 Vex World Championship","press2023Source1":"Team Blank · YouTube"});
-Object.assign(dictionary.zh,{navNews:"媒體報導",faqTitle:"常見問題"});Object.assign(dictionary.en,{faqTitle:"FAQ"});
+Object.assign(dictionary.zh,{navNews:"媒體報導",faqTitle:"常見問題"});Object.assign(dictionary.en,{faqTitle:"FAQ"});Object.assign(dictionary.zh,{pressSourceRadio:"環宇廣播電台《藍老師生涯學堂》",pressTitleRadio:"Voyage 第一次電台訪談：從 VEX AI 世界賽到偏鄉國小服務",newsListen:"收聽"});Object.assign(dictionary.en,{pressSourceRadio:"UNI Radio 96.7 FM (環宇廣播電台)",pressTitleRadio:"Voyage’s first radio interview: from the VEX AI World Championship to rural schools",newsListen:"Listen"});
 Object.assign(dictionary.en,{navNews:"Media Coverage"});
 Object.assign(dictionary.zh,{pressTitle0:"竹科實中學生奪 VEX AI 世界賽 Innovate Award 創新獎"});
 Object.assign(dictionary.en,{pressTitle0:"IBSH students win the Innovate Award at the VEX AI World Championship"});
