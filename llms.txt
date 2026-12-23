@@ -1,0 +1,31 @@
+# Voyage 機器人社區服務團隊 (Voyage Robotics Community Service)
+
+> 由新竹實驗中學雙語部（IBSH）四位學生發起的機器人社區服務團隊，將 LEGO EV3、micro:bit 與 Scratch 課程帶進新竹、苗栗偏鄉國小與社區。
+
+## Voyage 是什麼團隊？
+Voyage 機器人社區服務團隊（Voyage Robotics Community Service）2024 年由新竹實驗中學雙語部（IBSH）四位學生發起。團隊把機器人競賽累積的經驗，帶進偏鄉學校與社區，陪伴孩子動手學習機器人與程式設計。
+
+## Voyage 服務哪些地區和學校？
+服務以新竹、苗栗的偏鄉國小為主，已服務 10 多所學校、接觸 150 多位學生。試點學校是新竹縣寶山鄉的寶山國小與山湖分校，也到過寶山鄉新城國小、關西鎮錦山國小與玉山國小等學校。
+
+## 課程教什麼？
+有三個系列：LEGO EV3（自走避障車、循線機器人等）、micro:bit（名字徽章、心跳動畫、智慧計步器、感光小夜燈），以及 Scratch（動畫、互動故事、音樂與遊戲）。
+
+## 學校要怎麼邀請 Voyage 到校？
+請填寫學校需求調查，告訴我們學生的狀況、現有設備與教學需求。團隊會依內容評估適合的機器人服務活動。
+
+## 其他學校的學生可以加入志工嗎？
+可以，歡迎各校學生。請寫信到 voyage.community2024@gmail.com，與團隊聯絡。
+
+## Voyage 的發起學生有哪些機器人競賽經驗？
+團隊成員曾代表台灣參加國際機器人競賽，並在 2025 與 2026 年獲得 VEX AI 世界賽 Innovate Award 創新獎。相關報導整理在媒體報導。
+
+## 主要頁面
+- [首頁](https://voyage-robotics.github.io/)
+- [常見問題](https://voyage-robotics.github.io/faq.html)
+- [志工團隊與培訓](https://voyage-robotics.github.io/team.html)
+- [寶山教學歷程](https://voyage-robotics.github.io/journal-baoshan.html)
+- [媒體報導](https://voyage-robotics.github.io/news.html)
+- [竹苗偏鄉國小地圖](https://voyage-robotics.github.io/rural-schools.html)
+
+聯絡：voyage.community2024@gmail.com
